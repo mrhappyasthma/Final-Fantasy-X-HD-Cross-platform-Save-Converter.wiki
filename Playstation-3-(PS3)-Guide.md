@@ -7,7 +7,7 @@
 - [Tools](#Tools)
 - [Guide](#Guide)
 
-[Encrypt and copy the save file to PS3 (from another console)]()
+[Encrypt and copy the save file to PS3 (from another console)](#encrypt-and-copy-the-save-file-to-ps3-from-another-console)
 
 ## Compatibility
 
