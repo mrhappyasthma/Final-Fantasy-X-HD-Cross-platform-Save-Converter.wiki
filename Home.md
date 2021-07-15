@@ -18,11 +18,11 @@ The tool itself modifies arbitrary bytes of the save files, so there is a possib
 
 A helper tool to convert FFX saves between PS3/PS4/PSVita/Steam/Nintendo Switch/Xbox One.
 
-*The tool assumes you already have your existing FFX save file (decrypted, if needed) on your computer. For instructions, see [Extract a Decrypted Version of Your Save File](#extract-a-decrypted-version-of-your-save-file).*
+*The tool assumes you already have your existing FFX save file (decrypted, if needed) on your computer. For instructions, see the [Guides](#Guides).*
 
 Simply run the tool, select the `Save File Type` for the input save as well as the `Target Console`. Then simply press `Convert save file` and select your existing (decrypted) save.
 
-Lastly, follow the on-screen instructions for the post-work to get the new save loaded onto your target device. For instructions, see [Copying the New Save File to the Target Console](#copying-the-new-save-file-to-the-target-console).
+Lastly, follow the on-screen instructions for the post-work to get the new save loaded onto your target device. For instructions, see the [Guides](#Guides).
 
 ![Screenshot of the tool.](https://i.imgur.com/9gtNHnV.png)
 
