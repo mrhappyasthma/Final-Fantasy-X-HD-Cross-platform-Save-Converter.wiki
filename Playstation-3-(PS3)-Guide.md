@@ -1,5 +1,3 @@
-# Playstation 3 (PS3) Guide
-
 #### Table of Contents  
 [Compatibility](#Compatibility)
 - [Supported](#Supported)
