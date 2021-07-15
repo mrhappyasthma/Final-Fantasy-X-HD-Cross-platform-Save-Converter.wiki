@@ -1,11 +1,13 @@
 # Playstation 3 (PS3) Guide
 
 #### Table of Contents  
-[Compatibility](#Compativility)
+[Compatibility](#Compatibility)
 - [Supported](#Supported)
 - [Verified](#Verified)
 
 [Extracting saves from the PS3 (to port to another console)](#extracting-saves-from-the-ps3-to-port-to-another-console)
+- [Tools](#Tools)
+- [Guide](#Guide)
 
 ## Compatibility
 
