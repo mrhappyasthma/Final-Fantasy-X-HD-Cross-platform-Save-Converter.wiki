@@ -1,4 +1,4 @@
-#### Table of Contents  
+## Table of Contents  
 [Compatibility](#Compatibility)
 - [Supported](#Supported)
 - [Verified](#Verified)
