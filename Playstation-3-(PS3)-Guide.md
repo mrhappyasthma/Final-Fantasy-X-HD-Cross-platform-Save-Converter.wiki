@@ -4,7 +4,7 @@
 [Compatibility](#Compativility)
 - [Supported](#Supported)
 - [Verified](#Verified)
-[Extracting saves from the PS3 (to port to another console)]()
+[Extracting saves from the PS3 (to port to another console)](#extracting-saves-from-the-ps3-to-port-to-another-console)
 
 ## Compatibility
 
