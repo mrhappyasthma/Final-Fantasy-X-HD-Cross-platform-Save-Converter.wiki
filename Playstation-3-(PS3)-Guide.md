@@ -1,5 +1,11 @@
 # Playstation 3 (PS3) Guide
 
+#### Table of Contents  
+[Compatibility](#Compativility)
+- [Supported](#Supported)
+- [Verified](#Verified)
+[Extracting saves from the PS3 (to port to another console)]()
+
 ## Compatibility
 
 ### Supported 
@@ -11,7 +17,7 @@ This is the list of implemented save conversions, so far.
 |-----------|-----------------|-------|-----|----------|----------|
 | PS3 | YES | YES | NO | NO | NO |
 
-#### Verified
+### Verified
 
 'Verified' means that I tried going to/from the console to confirm it worked.
 
