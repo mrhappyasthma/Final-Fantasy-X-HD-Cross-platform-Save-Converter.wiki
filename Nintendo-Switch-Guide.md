@@ -7,7 +7,7 @@
 
 [Extract save file from Nintendo Switch (to port to another console)](#extract-save-file-from-nintendo-switch-to-port-to-another-console)
 
-[Copy the modified file to Nintendo Switch (from another console)]()
+[Copy the modified file to Nintendo Switch (from another console)](#copy-the-modified-file-to-nintendo-switch-from-another-console)
 
 ## Compatibility
 
