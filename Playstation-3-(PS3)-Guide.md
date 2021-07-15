@@ -8,6 +8,8 @@
 - [Guide](#Guide)
 
 [Encrypt and copy the save file to PS3 (from another console)](#encrypt-and-copy-the-save-file-to-ps3-from-another-console)
+- [Tools](#Tools)
+- [Guide](#Guide)
 
 ## Compatibility
 
@@ -74,6 +76,13 @@ Now we are done with this application. You can close it (or even uninstall it if
 You're now done with this software. You can close it or even uninstall it, if you do not anticipate needing to do these steps again.
 
 ## Encrypt and copy the save file to PS3 (from another console)
+
+### Tools
+
+- [Bruteforce Save Data](https://mega.nz/file/2hFEmYBR#k5Xi1c0xhBnVJ9SLN1QpnNmzrK15hjRRmpB5eT8uKFg)
+- [ps3tools](https://mega.nz/file/Sg8mHaQQ#WuoIbQUZRsFQqRaMTMouSqyf59_ggUz9umnG0nRhXOE)
+
+### Guide
 
 TODO: finish this section
 
