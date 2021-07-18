@@ -28,5 +28,15 @@ Lastly, follow the on-screen instructions for the post-work to get the new save 
 
 ## Guides
 
+### Completed
+
 - [Nintendo Switch Guide](https://github.com/mrhappyasthma/Final-Fantasy-X-HD-Cross-platform-Save-Converter/wiki/Nintendo-Switch-Guide)
 - [Playstation 3 (PS3) Guide](https://github.com/mrhappyasthma/Final-Fantasy-X-HD-Cross-platform-Save-Converter/wiki/Playstation-3-(PS3)-Guide)
+- [Playstation Vita (PS Vita) Guide](https://github.com/mrhappyasthma/Final-Fantasy-X-HD-Cross-platform-Save-Converter/wiki/Playstation-Vita-(PS-Vita)-Guide)
+- [Steam (PC, Linux, Mac) Guide](https://github.com/mrhappyasthma/Final-Fantasy-X-HD-Cross-platform-Save-Converter/wiki/Steam-(PC,-Linux,-Mac)-Guide)
+
+### Work in progress
+
+- [Playstation 2 (PS2) Guide](https://github.com/mrhappyasthma/Final-Fantasy-X-HD-Cross-platform-Save-Converter/wiki/Playstation-2-(PS2)-Guide)
+- [Playstation 4 (PS4) Guide](https://github.com/mrhappyasthma/Final-Fantasy-X-HD-Cross-platform-Save-Converter/wiki/Playstation-4-(PS4)-Guide)
+- [Xbox One Guide)(https://github.com/mrhappyasthma/Final-Fantasy-X-HD-Cross-platform-Save-Converter/wiki/Xbox-One-Guide)
