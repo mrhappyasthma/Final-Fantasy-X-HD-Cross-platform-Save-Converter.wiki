@@ -1,4 +1,5 @@
-## Table of Contents  
+# Table of Contents
+
 [Compatibility](#Compatibility)
 - [Supported](#Supported)
 - [Verified](#Verified)
@@ -11,9 +12,9 @@
 - [Tools](#Tools-1)
 - [Guide](#Guide-1)
 
-## Compatibility
+# Compatibility
 
-### Supported 
+## Supported 
 
 This is the list of implemented save conversions, so far.
 
@@ -22,7 +23,7 @@ This is the list of implemented save conversions, so far.
 |-----------|-----------------|-------|-----|----------|----------|
 | PS Vita | YES | YES | YES | NO | NO |
 
-### Verified
+## Verified
 
 'Verified' means that I tried going to/from the console to confirm it worked.
 
@@ -30,14 +31,14 @@ This is the list of implemented save conversions, so far.
 |-----------|-----------------|-------|-----|----------|----------|
 | PS Vita | NO | NO | NO | NO | NO |
 
-## Extracting saves from the PS Vita (to port to another console)
+# Extracting saves from the PS Vita (to port to another console)
 
-### Tools
+## Tools
 
 - Custom Firmware on your PS Vita (See [vita.hacks.guide](https://vita.hacks.guide/) for more details)
     - Vita Shell (You likely already installed this as part of the guide above, but otherwise the `VPK` can be downloaded [here](https://github.com/TheOfficialFloW/VitaShell).)
 
-### Guide
+## Guide
 
 _NOTE: This requires Custom Firmware (CFW) running on the Vita._
 
@@ -55,14 +56,14 @@ _NOTE: This requires Custom Firmware (CFW) running on the Vita._
 
 This save file can now be used as the input to the program, since it's already decrypted.
 
-## Encrypt and copy the save file to PS Vita (from another console)
+# Encrypt and copy the save file to PS Vita (from another console)
 
-### Tools
+## Tools
 
 - Custom Firmware on your PS Vita (See https://vita.hacks.guide/ for more details)
     - Vita Shell (You likely already installed this as part of the guide above, but otherwise the `VPK` can be downloaded [here](https://github.com/TheOfficialFloW/VitaShell).)
 
-### Guide
+## Guide
 
 0. Pre-work: The PS Vita requires you to overwrite an existing save file. If you have existing saves, just load one of them and save it to a new saveslot to act as the dummy save we will overwrite. Otherwise play the game for the first few minutes until you can make a save, to have a dummy save to overwrite.
 
