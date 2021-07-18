@@ -8,7 +8,7 @@
 - [Tools](#Tools)
 - [Guide](#Guide)
 
-[Encrypt and copy the save file to Steam (from another console)](#encrypt-and-copy-the-save-file-to-steam-from-another-console)
+[Encrypt and copy the save file to Steam (from another console)](#extracting-saves-from-steam-to-port-to-another-console)
 - [Tools](#Tools-1)
 - [Guide](#Guide-1)
 
