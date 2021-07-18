@@ -1,4 +1,4 @@
-## Table of Contents  
+# Table of Contents  
 [Compatibility](#Compatibility)
 - [Supported](#Supported)
 - [Verified](#Verified)
@@ -11,9 +11,9 @@
 - [Tools](#Tools-1)
 - [Guide](#Guide-1)
 
-## Compatibility
+# Compatibility
 
-### Supported 
+## Supported 
 
 This is the list of implemented save conversions, so far.
 
@@ -22,7 +22,7 @@ This is the list of implemented save conversions, so far.
 |-----------|-----------------|-------|-----|----------|----------|
 | PS3 | YES | YES | NO | NO | NO |
 
-### Verified
+## Verified
 
 'Verified' means that I tried going to/from the console to confirm it worked.
 
@@ -30,14 +30,14 @@ This is the list of implemented save conversions, so far.
 |-----------|-----------------|-------|-----|----------|----------|
 | PS3 | NO | NO | NO | NO | NO |
 
-## Extracting saves from the PS3 (to port to another console)
+# Extracting saves from the PS3 (to port to another console)
 
-### Tools
+## Tools
 
 - [Bruteforce Save Data](https://mega.nz/file/2hFEmYBR#k5Xi1c0xhBnVJ9SLN1QpnNmzrK15hjRRmpB5eT8uKFg)
 - [ps3tools](https://mega.nz/file/Sg8mHaQQ#WuoIbQUZRsFQqRaMTMouSqyf59_ggUz9umnG0nRhXOE)
 
-### Guide
+## Guide
 
 1. Copy your save file from your PS3 to a USB drive. And then copy it onto you computer.
 
@@ -75,14 +75,14 @@ Now we are done with this application. You can close it (or even uninstall it if
 
 You're now done with this software. You can close it or even uninstall it, if you do not anticipate needing to do these steps again.
 
-## Encrypt and copy the save file to PS3 (from another console)
+# Encrypt and copy the save file to PS3 (from another console)
 
-### Tools
+## Tools
 
 - [Bruteforce Save Data](https://mega.nz/file/2hFEmYBR#k5Xi1c0xhBnVJ9SLN1QpnNmzrK15hjRRmpB5eT8uKFg)
 - [ps3tools](https://mega.nz/file/Sg8mHaQQ#WuoIbQUZRsFQqRaMTMouSqyf59_ggUz9umnG0nRhXOE)
 
-### Guide
+## Guide
 
 TODO: finish this section
 
