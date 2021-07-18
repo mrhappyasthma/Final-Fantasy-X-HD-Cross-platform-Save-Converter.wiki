@@ -59,7 +59,8 @@ You can use these save file(s) as the inputs to the program.
 
 3. Copy this file to the save file location from step 0.
 
-4. Load the save file on your PS3 (it may look weird, but this is normal). See [Known Issues](https://github.com/mrhappyasthma/Final-Fantasy-X-HD-Cross-platform-Save-Converter/wiki/Known-Issues) for more details.
+4. Load the save file on your PS3 (it may look weird, but this is normal).
+    - See [Known Issues](https://github.com/mrhappyasthma/Final-Fantasy-X-HD-Cross-platform-Save-Converter/wiki/Known-Issues) for more details.
 
 5. Use an in-game save point to save the game. (Either to a new save slot or overwriting the existing slot.) This will fix the weirdness.
 
