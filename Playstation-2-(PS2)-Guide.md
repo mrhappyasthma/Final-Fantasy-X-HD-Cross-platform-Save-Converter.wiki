@@ -45,7 +45,6 @@ This is the list of implemented save conversions, so far.
 | PS Vita | YES |
 | Xbox One| NO |
 
-
 # Extract PS2 Save File
 
 PS2 saves come in a ton of different formats. I'll cover a few of the most common kinds here:
