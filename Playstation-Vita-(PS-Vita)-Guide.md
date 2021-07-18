@@ -7,7 +7,7 @@
 - [Tools](#Tools)
 - [Guide](#Guide)
 
-[Encrypt and copy the save file to PS3 (from another console)](#encrypt-and-copy-the-save-file-to-ps3-from-another-console)
+[Encrypt and copy the save file to PS Vita (from another console)](#encrypt-and-copy-the-save-file-to-ps-vita-from-another-console)
 - [Tools](#Tools-1)
 - [Guide](#Guide-1)
 
@@ -55,7 +55,7 @@ _NOTE: This requires Custom Firmware (CFW) running on the Vita._
 
 This save file can now be used as the input to the program, since it's already decrypted.
 
-## Encrypt and copy the save file to PS3 (from another console)
+## Encrypt and copy the save file to PS Vita (from another console)
 
 ### Tools
 
