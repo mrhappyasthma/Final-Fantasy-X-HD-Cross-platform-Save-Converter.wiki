@@ -69,7 +69,7 @@ This save file can now be used as the input to the program, since it's already d
 1. Rename the file from `dataXXXX.bin` by replacing the `XXXX` with a number from 0000-0999 that DOES collide with an existing save slot. (Such as the save we made in step 0.)
 
 2. Copy this file to your PS Vita, such as over FTP (from `Vita Shell`) or by plugging your console in to your computer using USB, copy this (decrypted) save file to your vita.
-    - (The file location does not matter much. I would just put it at the root of `ux0:`.
+    - (The file location does not matter much. I would just put it at the root of `ux0:`).
 
 3. Use `Vita Shell` and locate the new save file. Press `Triangle` and `Copy` the new save file.
     - (Note: `Move` did not work correctly for me. So be sure to use `Copy`.)
