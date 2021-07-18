@@ -1,4 +1,4 @@
-## Table of Contents
+# Table of Contents
 
 [Compatibility](#Compatibility)
 - [Supported](#Supported)
@@ -12,9 +12,9 @@
 - [Tools](#Tools-1)
 - [Guide](#Guide-1)
 
-## Compatibility
+# Compatibility
 
-### Supported 
+## Supported 
 
 This is the list of implemented save conversions, so far.
 
@@ -23,7 +23,7 @@ This is the list of implemented save conversions, so far.
 |-----------|-----------------|-------|-----|----------|----------|
 | Steam | YES | YES | NO | YES | NO |
 
-### Verified
+## Verified
 
 'Verified' means that I tried going to/from the console to confirm it worked.
 
@@ -31,13 +31,13 @@ This is the list of implemented save conversions, so far.
 |-----------|-----------------|-------|-----|----------|----------|
 | Steam | NO | NO | NO | NO | NO |
 
-## Extracting saves from Steam (to port to another console)
+# Extracting saves from Steam (to port to another console)
 
-### Tools
+## Tools
 
 - None :)
 
-### Guide
+## Guide
 
 1. Locate your FFX [save location](https://www.pcgamingwiki.com/wiki/Final_Fantasy_X/X-2_HD_Remaster#Save_game_data_location) for your computer.
 
@@ -45,13 +45,13 @@ This is the list of implemented save conversions, so far.
 
 You can use these save file(s) as the inputs to the program.
 
-## Encrypt and copy the save file to PS Vita (from another console)
+# Encrypt and copy the save file to PS Vita (from another console)
 
-### Tools
+## Tools
 
 - None :)
 
-### Guide
+## Guide
 
 1. Locate your FFX [save location](https://www.pcgamingwiki.com/wiki/Final_Fantasy_X/X-2_HD_Remaster#Save_game_data_location) for your computer.
 
