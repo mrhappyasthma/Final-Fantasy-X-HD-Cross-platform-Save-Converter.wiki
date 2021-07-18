@@ -18,17 +18,25 @@
 
 This is the list of implemented save conversions, so far.
 
-| Supported | Nintendo Switch | Steam | PS4 |  PS Vita | Xbox One |
-|-----------|-----------------|-------|-----|----------|----------|
-| PS3 | YES | YES | NO | NO | NO |
+| Supported | PS3 |
+|-----------|-----|
+| Nintendo Switch | YES |
+| Steam | YES |
+| PS4 | NO |
+| PS Vita | YES |
+| Xbox One| NO |
 
 ## Verified
 
 'Verified' means that I tried going to/from the console to confirm it worked.
 
-| Supported | Nintendo Switch | Steam | PS4 |  PS Vita | Xbox One |
-|-----------|-----------------|-------|-----|----------|----------|
-| PS3 | NO | NO | NO | NO | NO |
+| Supported | PS3 |
+|-----------|-----|
+| Nintendo Switch | NO |
+| Steam | NO |
+| PS4 | NO |
+| PS Vita | NO |
+| Xbox One| NO |
 
 # Extracting saves from the PS3 (to port to another console)
 
