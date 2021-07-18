@@ -1,5 +1,18 @@
 # TODO: Finish the guide
 
+## Table of Contents  
+
+[Extract PS2 Save File](#extract-ps2-save-file)
+- [Digital PS2 save files (AR Max, CodeBreaker, nPort, XPort, Sharkport, etc.)](#digital-ps2-save-files-ar-max-codebreaker-nport-xport-sharkport-etc)
+    - [Tools](#Tools)
+    - [Guide](#Guide)
+- [Playstation 2 Virtual Memory Card (e.g. from backwards compatible PS3 consoles)](#playstation-2-virtual-memory-card-eg-from-backwards-compatible-ps3-consoles)
+    - [Tools](#Tools-1)
+    - [Guide](#Guide-1)
+- [Physical Memory Card](#physical-memory-card)
+    - [Tools](#Tools-2)
+    - [Guide](#Guide-2)
+
 ## Extract PS2 Save File
 
 PS2 saves come in a ton of different formats. I'll cover a few of the most common kinds here:
