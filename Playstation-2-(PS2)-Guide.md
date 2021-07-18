@@ -1,5 +1,3 @@
-# TODO: Finish the guide
-
 # Table of Contents
 
 [Compatibility](#Compatibility)
@@ -18,6 +16,8 @@
     - [Guide](#Guide-2)
 
 # Compatibility
+
+**NOTE: Downgrading HD saves back to PS2 is not currently supported. It should theoretically be possible, but I don't have a good way to test it.**
 
 ## Supported 
 
