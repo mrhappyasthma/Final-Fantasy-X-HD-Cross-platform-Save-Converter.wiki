@@ -90,6 +90,7 @@ TODO: finish this section
 
 2. Use a USB flashdrive to copy the encrypted PS3 folder back to the device.
 
-3. Load the save file on your PS3 (it may look weird, but this is normal). See [Known Issues](https://github.com/mrhappyasthma/Final-Fantasy-X-HD-Cross-platform-Save-Converter/wiki/Known-Issues) for more details.
+3. Load the save file on your PS3 (it may look weird, but this is normal).
+    - See [Known Issues](https://github.com/mrhappyasthma/Final-Fantasy-X-HD-Cross-platform-Save-Converter/wiki/Known-Issues) for more details.
 
 4. Use an in-game save point to save the game. (Either to a new save slot or overwriting the existing slot.) This will fix the weirdness.
