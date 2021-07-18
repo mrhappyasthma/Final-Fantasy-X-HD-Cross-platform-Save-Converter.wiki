@@ -39,8 +39,6 @@ This is the list of implemented save conversions, so far.
 
 ### Guide
 
-### Extract your save file from PS Vita
-
 _NOTE: This requires Custom Firmware (CFW) running on the Vita._
 
 1. Open `Vita Shell` and navigate to 'ux0:user/00/savedata/'.
