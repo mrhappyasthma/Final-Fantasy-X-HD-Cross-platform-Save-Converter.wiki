@@ -1,6 +1,6 @@
 # TODO: Finish the guide
 
-## Table of Contents  
+# Table of Contents  
 
 [Extract PS2 Save File](#extract-ps2-save-file)
 - [Digital PS2 save files (AR Max, CodeBreaker, nPort, XPort, Sharkport, etc.)](#digital-ps2-save-files-ar-max-codebreaker-nport-xport-sharkport-etc)
@@ -13,11 +13,11 @@
     - [Tools](#Tools-2)
     - [Guide](#Guide-2)
 
-## Extract PS2 Save File
+# Extract PS2 Save File
 
 PS2 saves come in a ton of different formats. I'll cover a few of the most common kinds here:
 
-### Digital PS2 save files (AR Max, CodeBreaker, nPort, XPort, Sharkport, etc.)
+## Digital PS2 save files (AR Max, CodeBreaker, nPort, XPort, Sharkport, etc.)
 
 - If your save file is in one of these formats, then follow these instructions.
     - `.pws` (AR Max Cower Save)
@@ -32,11 +32,11 @@ PS2 saves come in a ton of different formats. I'll cover a few of the most commo
     - `.xpo` (X-Port 1)
     - `.xps` (X-Port 2)
 
-#### Tools
+### Tools
 
 - [PS2 Save Builder](https://www.ps2savetools.com/download/ps2-save-builder/)
 
-#### Guide
+### Guide
 
 1. Copy your save file to your PC.
 
@@ -50,15 +50,15 @@ PS2 saves come in a ton of different formats. I'll cover a few of the most commo
 
 This save file can be used as an input to the program.
 
-### Playstation 2 Virtual Memory Card (e.g. from backwards compatible PS3 consoles)
+## Playstation 2 Virtual Memory Card (e.g. from backwards compatible PS3 consoles)
 
 - If your save file is in the `.psv` format, then follow these instructions.
 
-#### Tools
+### Tools
 
 - [PSV Exporter](https://gbatemp.net/download/psv-exporter.36488/)
 
-#### Guide
+### Guide
 
 1. Copy your save file to your PC.
 
@@ -72,13 +72,13 @@ This save file can be used as an input to the program.
 
 This save file can be used as an input to the program.
 
-### Physical memory card
+## Physical memory card
 
-#### Tools
+### Tools
 
 - [Playstation 3 Memory Card Adapter](https://en.wikipedia.org/wiki/PlayStation_3_accessories#Memory_card_adapter)
 
-#### Guide
+### Guide
 
 TODO
 
