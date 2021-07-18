@@ -1,6 +1,10 @@
 # TODO: Finish the guide
 
-# Table of Contents  
+# Table of Contents
+
+[Compatibility](#Compatibility)
+- [Supported](#Supported)
+- [Verified](#Verified)
 
 [Extract PS2 Save File](#extract-ps2-save-file)
 - [Digital PS2 save files (AR Max, CodeBreaker, nPort, XPort, Sharkport, etc.)](#digital-ps2-save-files-ar-max-codebreaker-nport-xport-sharkport-etc)
@@ -12,6 +16,25 @@
 - [Physical Memory Card](#physical-memory-card)
     - [Tools](#Tools-2)
     - [Guide](#Guide-2)
+
+# Compatibility
+
+## Supported 
+
+This is the list of implemented save conversions, so far.
+
+| Supported | Nintendo Switch | Steam | PS3 | PS4 |  PS Vita | Xbox One |
+|-----------|-----------------|-------|-----|-----|----------|----------|
+| PS2 | YES | YES | YES | NO | YES | NO |
+
+## Verified
+
+'Verified' means that I tried going to/from the console to confirm it worked.
+
+| Supported | Nintendo Switch | Steam | PS3 | PS4 |  PS Vita | Xbox One |
+|-----------|-----------------|-------|-----|-----|----------|----------|
+| PS3 | NO | NO | NO | NO | YES | NO |
+
 
 # Extract PS2 Save File
 
