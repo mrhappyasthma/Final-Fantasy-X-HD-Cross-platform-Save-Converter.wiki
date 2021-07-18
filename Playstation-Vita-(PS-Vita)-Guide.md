@@ -47,11 +47,13 @@ _NOTE: This requires Custom Firmware (CFW) running on the Vita._
 
 2. Press `Triangle` over the `PCSE00293/` folder and select `Open decrypted`.
 
-3. Move the cursor to the save file that you want to extract and press `Triangle` and `Copy` the file. (The save files are numbered from `0000` to `0999`. The ormat is `dataXXXX.bin`, where `XXXX` is one of the numbers. For example, `data0001.bin` corresponds to the second game save.)
+3. Move the cursor to the save file that you want to extract and press `Triangle` and `Copy` the file.
+    - (The save files are numbered from `0000` to `0999`. The ormat is `dataXXXX.bin`, where `XXXX` is one of the numbers. For example, `data0001.bin` corresponds to the second game save.)
 
 4. Navigate somewhere outside of the current folder, which as the root of `ux0:` and press `Triangle` to paste the (now decrypted) save.
 
-5. Using FTP (from `Vita Shell`) or by plugging your console in to your computer using USB, copy this (decrypted) save file to your PC. (NOTE: It's important to follow steps 2-4 to create a decrypted copy of the save. Trying to move the original file directly to your computer will move the encrypted version, which cannot be converted between consoles.)
+5. Using FTP (from `Vita Shell`) or by plugging your console in to your computer using USB, copy this (decrypted) save file to your PC.
+    - (NOTE: It's important to follow steps 2-4 to create a decrypted copy of the save. Trying to move the original file directly to your computer will move the encrypted version, which cannot be converted between consoles.)
 
 This save file can now be used as the input to the program, since it's already decrypted.
 
