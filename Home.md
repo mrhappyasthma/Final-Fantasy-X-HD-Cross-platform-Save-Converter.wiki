@@ -39,4 +39,4 @@ Lastly, follow the on-screen instructions for the post-work to get the new save 
 
 - [Playstation 2 (PS2) Guide](https://github.com/mrhappyasthma/Final-Fantasy-X-HD-Cross-platform-Save-Converter/wiki/Playstation-2-(PS2)-Guide)
 - [Playstation 4 (PS4) Guide](https://github.com/mrhappyasthma/Final-Fantasy-X-HD-Cross-platform-Save-Converter/wiki/Playstation-4-(PS4)-Guide)
-- [Xbox One Guide)(https://github.com/mrhappyasthma/Final-Fantasy-X-HD-Cross-platform-Save-Converter/wiki/Xbox-One-Guide)
+- [Xbox One Guide](https://github.com/mrhappyasthma/Final-Fantasy-X-HD-Cross-platform-Save-Converter/wiki/Xbox-One-Guide)
