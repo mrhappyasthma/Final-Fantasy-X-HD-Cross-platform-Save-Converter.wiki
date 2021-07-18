@@ -51,7 +51,7 @@ _NOTE: This requires Custom Firmware (CFW) running on the Vita._
 4. Navigate somewhere outside of the current folder, which as the root of `ux0:` and press `Triangle` to paste the (now decrypted) save.
 
 5. Using FTP (from `Vita Shell`) or by plugging your console in to your computer using USB, copy this (decrypted) save file to your PC.
-    - (NOTE: It's important to follow steps 2-4 to create a decrypted copy of the save. Trying to move the original file directly to your computer will move the encrypted version, which cannot be converted between consoles.)
+    - (Note: It's important to follow steps 2-4 to create a decrypted copy of the save. Trying to move the original file directly to your computer will move the encrypted version, which cannot be converted between consoles.)
 
 This save file can now be used as the input to the program, since it's already decrypted.
 
@@ -64,12 +64,25 @@ This save file can now be used as the input to the program, since it's already d
 
 ### Guide
 
-TODO: finish this section
+0. Pre-work: The PS Vita requires you to overwrite an existing save file. If you have existing saves, just load one of them and save it to a new saveslot to act as the dummy save we will overwrite. Otherwise play the game for the first few minutes until you can make a save, to have a dummy save to overwrite.
 
-1. Use a tool such as 'Bruteforce Sava Data to encrypt the SAVES file.
+1. Rename the file from `dataXXXX.bin` by replacing the `XXXX` with a number from 0000-0999 that DOES collide with an existing save slot. (Such as the save we made in step 0.)
 
-2. Use a USB flashdrive to copy the encrypted PS3 folder back to the device.
+2. Copy this file to your PS Vita, such as over FTP (from `Vita Shell`) or by plugging your console in to your computer using USB, copy this (decrypted) save file to your vita.
+    - (The file location does not matter much. I would just put it at the root of `ux0:`.
 
-3. Load the save file on your PS3 (it may look weird, but this is normal). See [Known Issues](https://github.com/mrhappyasthma/Final-Fantasy-X-HD-Cross-platform-Save-Converter/wiki/Known-Issues) for more details.
+3. Use `Vita Shell` and locate the new save file. Press `Triangle` and `Copy` the new save file.
+    - (Note: `Move` did not work correctly for me. So be sure to use `Copy`.)
 
-4. Use an in-game save point to save the game. (Either to a new save slot or overwriting the existing slot.) This will fix the weirdness.
+4. Navigate to `ux0:user/00/savedata/`.
+
+5. Press `Triangle` over the `PCSE00293/` folder and select `Open decrypted`.
+
+6. Then press `Triangle` and `Paste`.
+
+7. Load this save file on your PS Vita by launching the game.
+    - (Note: it may still resemble the previous save file that was there, but this is normal).
+
+8. Use an in-game save point to save the currently running game. This will correct the save file.
+
+And now you're done!
