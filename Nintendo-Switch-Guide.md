@@ -1,6 +1,6 @@
 **_NOTE: If you are using a Nintendo Switch as your source or destination for your save file, you'll need to have a Switch running Custom Firmware (CFW). This is outside the scope of this article, so for more details, see https://switch.homebrew.guide/._**
 
-## Table of Contents  
+# Table of Contents  
 [Compatibility](#Compatibility)
 - [Supported](#Supported)
 - [Verified](#Verified)
@@ -9,9 +9,9 @@
 
 [Copy the modified file to Nintendo Switch (from another console)](#copy-the-modified-file-to-nintendo-switch-from-another-console)
 
-## Compatibility
+# Compatibility
 
-### Supported 
+## Supported 
 
 This is the list of implemented save conversions, so far.
 
@@ -20,7 +20,7 @@ This is the list of implemented save conversions, so far.
 |-----------|-----------------|-------|-----|----------|----------|
 | Nintendo Switch | YES | YES | NO | NO | NO |
 
-### Verified
+## Verified
 
 'Verified' means that I tried going to/from the console to confirm it worked.
 
@@ -28,7 +28,7 @@ This is the list of implemented save conversions, so far.
 |-----------|-----------------|-------|-----|----------|----------|
 | Nintendo Switch| NO | NO | NO | NO | NO |
 
-## Extract save file from Nintendo Switch (to port to another console)
+# Extract save file from Nintendo Switch (to port to another console)
 
 0. Launch FFX and get far enough in the story to make a save file. (If you don't already have one.)
 
@@ -42,7 +42,7 @@ This is the list of implemented save conversions, so far.
 
 5. Use these save file(s) as the inputs to the program.
 
-## Copy the modified file to Nintendo Switch (from another console)
+# Copy the modified file to Nintendo Switch (from another console)
 
 0. Launch FFX and get far enough in the story to make a save file. (If you don't already have one.)
 
