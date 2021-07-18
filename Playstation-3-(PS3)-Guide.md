@@ -1,4 +1,5 @@
-# Table of Contents  
+# Table of Contents
+
 [Compatibility](#Compatibility)
 - [Supported](#Supported)
 - [Verified](#Verified)
@@ -16,7 +17,6 @@
 ## Supported 
 
 This is the list of implemented save conversions, so far.
-
 
 | Supported | Nintendo Switch | Steam | PS4 |  PS Vita | Xbox One |
 |-----------|-----------------|-------|-----|----------|----------|
