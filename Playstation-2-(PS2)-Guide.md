@@ -48,8 +48,6 @@ PS2 saves come in a ton of different formats. I'll cover a few of the most commo
 
 5. Select a destination to save this extracted save to.
 
-6. If this file is from the US version (i.e. started with `BALUS`), continue with the Converting US Saves.
-
 Now your file is ready to be used as an input to the program!
 
 ## Playstation 2 Virtual Memory Card (e.g. from backwards compatible PS3 consoles)
@@ -71,8 +69,6 @@ Now your file is ready to be used as an input to the program!
 4. Right-click on that file and select `Extract File`.
 
 5. Select a destination to save this extracted save to.
-
-6. If this file is from the US version (i.e. started with `BALUS`), continue with the Converting US Saves.
 
 Now your file is ready to be used as an input to the program!
 
